@@ -90,6 +90,6 @@ Enter choice: 1
 Nodes: 6  
 Edges: 6  
 
-Enter choice: 3
-Cycle Exists: False  
+Enter choice: 7
+(Program exits)
 
