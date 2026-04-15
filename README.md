@@ -90,7 +90,6 @@ Enter choice: 1
 Nodes: 6  
 Edges: 6  
 
-Enter choice: 6  
-Enter depot name: DepotA  
-Found: Depot info  
+Enter choice: 3
+Cycle Exists: False  
 
